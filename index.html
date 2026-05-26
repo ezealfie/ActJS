@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<script src="script.js"></script>    
+
+    <main>
+        <h2>Inscripción viaje a Londres</h2>
+        <form action="">
+            <label for="nombre">Ingrese su nombre</label>
+            <input type="text" name="nombre" id="nombre">
+            <br>
+            <label for="edad">Ingrese su edad</label>
+            <input type="number" name="edad" id="edad" min="0">
+            <br>
+            <label for="promedio1">Ingrese su promedio en 1er año</label>
+            <input type="number" name="promedio1" id="promedio1" min="0">
+            <br>
+            <label for="promedio2">Ingrese su promedio en 2do año</label>
+            <input type="number" name="promedio2" id="promedio2" min="0">
+            <br>
+            <label for="aprobados">Seleccione los temas aprobados</label>
+            <select name="aprobados" id="aprobados">
+                <option value="1">Listening</option>
+                <option value="1">Writing</option>
+                <option value="3">Ambos</option>
+            </select>
+            <br>
+            <label for="campamento">¿Desea realizar el campamento?</label>
+            <input type="checkbox" name="campamento" id="campamento">
+            <br>
+            <input type="button" onclick="validar()" value="Verificar Inscripción">
+        </form>
+    <h2 id="devolucion"></h2>
+
+    </main>
+</body>
+
+</html>
