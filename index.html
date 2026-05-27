@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Inscripción Londres</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-<script src="script.js"></script>    
+    <script src="script.js"></script>
 
     <main>
         <h2>Inscripción viaje a Londres</h2>
@@ -21,15 +21,17 @@
             <input type="number" name="edad" id="edad" min="0">
             <br>
             <label for="promedio1">Ingrese su promedio en 1er año</label>
-            <input type="number" name="promedio1" id="promedio1" min="0">
+            <input type="number" name="promedio1" id="promedio1" min="0" max="10">
             <br>
             <label for="promedio2">Ingrese su promedio en 2do año</label>
-            <input type="number" name="promedio2" id="promedio2" min="0">
+            <input type="number" name="promedio2" id="promedio2" min="0" max="10">
             <br>
             <label for="aprobados">Seleccione los temas aprobados</label>
             <select name="aprobados" id="aprobados">
+                <option>Seleccione una opcion</option>
+                <option value="0">Ninguna</option>
                 <option value="1">Listening</option>
-                <option value="1">Writing</option>
+                <option value="2">Writing</option>
                 <option value="3">Ambos</option>
             </select>
             <br>
@@ -38,7 +40,8 @@
             <br>
             <input type="button" onclick="validar()" value="Verificar Inscripción">
         </form>
-    <h2 id="devolucion"></h2>
+        <h2 id="devolucion"></h2>
+        <h4 id="razon"></h4>
 
     </main>
 </body>
